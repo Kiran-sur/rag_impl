@@ -1,0 +1,12 @@
+# Sensitive information
+.env
+
+# Local Vector Database
+db_google_ai/
+
+# Data files (optional: ignore if you don't want to upload your PDFs)
+data/*.pdf
+
+# Python environment and cache
+__pycache__/
+*.pyc

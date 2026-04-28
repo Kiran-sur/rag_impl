@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-google-vertexai
+langchain-google-genai
+google-cloud-aiplatform
+chromadb
+pypdf
+gradio
+sentence-transformers
+python-dotenv
